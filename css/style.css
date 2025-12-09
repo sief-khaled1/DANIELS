@@ -1,0 +1,717 @@
+/* global style */
+
+ul {
+    list-style: none;
+}
+
+/* navbar style */
+
+.container .navbar-brand {
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    line-height: 60px;
+    font-weight: 800;
+    color: rgb(255, 255, 255);
+}
+
+.nav-item a {
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: rgb(255, 255, 255);
+}
+
+.navbar .nav-link::before {
+    content: "";
+    width: 0;
+    height: 1.5px;
+    position: absolute;
+    top: 28px;
+    background-color: rgb(255, 255, 255);
+    transition: width 0.5s ease;
+}
+
+.navbar .nav-link:focus,
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: rgb(255, 255, 255);
+}
+
+.navbar .nav-link.active::before {
+    width: 75%;
+}
+
+.nav-link:hover {
+    color: white;
+}
+
+.navbar {
+    transition: all 0.5s;
+    background-color: transparent;
+}
+
+.navbar-scrolled {
+    background-color: white !important;
+    transition: all 0.5s;
+}
+
+.navbar-scrolled .container .navbar-brand {
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    line-height: 60px;
+    font-weight: 800;
+    color: rgb(28, 28, 28);
+}
+
+.navbar-scrolled .container .nav-item a {
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: rgb(17, 17, 17);
+}
+
+.navbar-scrolled .nav-link::before {
+    content: "";
+    width: 0;
+    height: 1.5px;
+    position: absolute;
+    top: 28px;
+    background-color: rgb(17, 17, 17);
+    transition: width 0.5s ease;
+}
+
+.navbar-scrolled .nav-link:focus::before,
+.navbar-scrolled .nav-link:active::before {
+    width: 75%;
+}
+
+.navbar-scrolled .nav-link:hover {
+    color: white;
+}
+
+@media (max-width:992px) {
+
+    .nav-link:focus::before,
+    .nav-link:active::before {
+        width: 0;
+    }
+
+    .navbar-collapse .nav-link {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 15px 0;
+    }
+}
+
+/* header style */
+
+#home {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6)), url(../img/bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#home span {
+    font-family: "Montserrat", sans-serif;
+    font-size: 50px;
+    line-height: 55px;
+    font-weight: 800;
+    color: rgb(255, 255, 255);
+}
+
+#home .animate-span span {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(28px, 5vw, 60px);
+    line-height: 72px;
+    font-weight: 400;
+    color: rgb(255, 255, 255);
+}
+
+.list-1 {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.list-1 a i {
+    font-size: 14px;
+    line-height: 14px;
+    color: rgb(255, 255, 255);
+}
+
+/*about style */
+
+.about-content .about-header h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 30px;
+    line-height: 33px;
+    font-weight: 800;
+    color: rgb(52, 52, 52);
+}
+
+.about-content .about-header span {
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: rgb(153, 153, 153);
+    letter-spacing: 2px;
+}
+
+.about-content .about-p {
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    line-height: 24px;
+    font-weight: 400;
+    color: rgb(116, 129, 130);
+    width: 90%;
+}
+
+.progress-bar {
+    background-color: #1C1C1C;
+}
+
+.about-content .progress {
+    height: 1.5rem;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 90%;
+}
+
+.progress-content p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    line-height: 14px;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+}
+
+.about-buttons button {
+    padding: 8px 25px;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    line-height: 19px;
+    font-weight: 400;
+}
+
+.button-1 {
+    background-color: #1C1C1C;
+    color: #EDEDED;
+    transition: all 0.5s;
+}
+
+.button-2 {
+    background-color: #FFFFFF;
+    color: #343434;
+    border: 1px solid #1C1C1C;
+    transition: all 0.5s;
+}
+
+.button-1:hover {
+    background-color: #FFFFFF;
+    color: #343434;
+    border: 1px solid #1C1C1C;
+}
+
+.button-2:hover {
+    background-color: #1C1C1C;
+    color: #EDEDED;
+}
+
+.about-img img {
+    width: 83%;
+}
+
+.about-img::after {
+    content: "";
+    background-image: url(../img/dots.png);
+    background-repeat: repeat;
+    width: 85%;
+    height: 85%;
+    position: absolute;
+    left: 20px;
+    bottom: -30px;
+    z-index: -1;
+}
+
+/* services style */
+
+#services h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    line-height: 44px;
+    font-weight: 900;
+    color: rgb(52, 52, 52);
+    position: relative;
+    z-index: 4;
+    display: inline-block;
+}
+
+#services h2::after {
+    content: "";
+    background-image: url(../img/dots.png);
+    background-repeat: repeat;
+    width: 100%;
+    height: 25px;
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: -1;
+}
+
+.services-card {
+    box-shadow: 0px 0px 5px 10px #F4F4F4;
+}
+
+.services-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #F7F7F7;
+    transition: all 0.5s;
+}
+
+.services-icon i {
+    font-size: 30px;
+    line-height: 30px;
+    transition: all 0.5s;
+}
+
+.services-card h3 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    line-height: 20px;
+    font-weight: 800;
+    color: rgb(52, 52, 52);
+}
+
+.services-card p {
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    line-height: 22px;
+    font-weight: 400;
+    color: rgb(116, 129, 130);
+    word-spacing: 1.5px;
+}
+
+.services-card:hover .services-icon {
+    background-color: #1C1C1C;
+}
+
+.services-card:hover .services-icon i {
+    color: #EEEEEE;
+}
+
+/* portfolio style */
+
+#works h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    line-height: 44px;
+    font-weight: 900;
+    color: rgb(52, 52, 52);
+    position: relative;
+    z-index: 4;
+    display: inline-block;
+}
+
+#works h2::after {
+    content: "";
+    background-image: url(../img/dots.png);
+    background-repeat: repeat;
+    width: 100%;
+    height: 25px;
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: -1;
+}
+
+.layer {
+    opacity: 0;
+    position: absolute;
+    transform: translateY(20px);
+    background-color: #FDFDFD;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: all 0.5s;
+    inset: 5px;
+}
+
+.work-card:hover .layer {
+    opacity: 1;
+    transform: translateY(0px);
+}
+
+.layer p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+    line-height: 13px;
+    font-weight: 700;
+    color: rgb(52, 52, 52);
+    transform: translateY(-10px);
+    transition: all 0.5s;
+}
+
+.icon-1 {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: rgba(0, 4, 0);
+    transition: all 0.2s;
+    transition: transform 0.5s;
+    transform: translateY(10px);
+}
+
+.work-card:hover .icon-1,
+.work-card:hover .layer p {
+    transform: translateY(0)
+}
+
+.icon-1 i {
+    font-size: 14px;
+    line-height: 28px;
+    color: #FDFDFD;
+    transition: all 0.2s;
+}
+
+.icon-1:hover {
+    background-color: #FDFDFD;
+    border: 1px solid rgba(0, 4, 0);
+}
+
+.icon-1:hover i {
+    color: rgba(0, 4, 0);
+}
+
+.nav-pills .nav-link,
+.nav-pills .show>.nav-link,
+.nav-pills .nav-link.active {
+    background-color: transparent;
+    color: rgb(34, 34, 34);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    line-height: 23px;
+    font-weight: 700;
+}
+
+.nav-pills .nav-item .nav-link::after {
+    content: "";
+    width: 0;
+    height: 3px;
+    background: #111;
+    transition: all 0.4s;
+    position: absolute;
+    left: 17%;
+    top: 80%;
+}
+
+.nav-pills .nav-item .nav-link.active::after {
+    width: 65%;
+}
+
+/* clients style */
+
+#clients h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    line-height: 44px;
+    font-weight: 900;
+    color: rgb(52, 52, 52);
+    position: relative;
+    z-index: 4;
+    display: inline-block;
+}
+
+#clients h2::after {
+    content: "";
+    background-image: url(../img/dots.png);
+    background-repeat: repeat;
+    width: 100%;
+    height: 25px;
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: -1;
+}
+
+.client-img img {
+    width: 18%;
+}
+
+#clients .container p {
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    line-height: 24px;
+    font-weight: 400;
+    color: rgb(116, 129, 130);
+    word-spacing: 2px;
+}
+
+#clients .container h5 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    line-height: 18px;
+    font-weight: 600;
+    color: rgb(52, 52, 52);
+}
+
+#clients .container span {
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    line-height: 17px;
+    font-weight: 600;
+    color: rgb(136, 136, 136);
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    margin: 0px 7px;
+    border-radius: 50%;
+    background-color: #bacfc8;
+}
+
+.carousel-indicators .active {
+    background-color: #869791;
+}
+
+/* stat style */
+
+.stat .stat-1 i {
+    font-size: 30px;
+    line-height: 30px;
+    color: rgb(52, 52, 52);
+}
+
+.stat .stat-1 p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 30px;
+    line-height: 33px;
+    font-weight: 900;
+    color: rgb(52, 52, 52);
+}
+
+.stat .stat-1 span {
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    line-height: 24px;
+    font-weight: 700;
+    color: rgb(116, 129, 130);
+}
+
+/* team style */
+
+#team h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    line-height: 44px;
+    font-weight: 900;
+    color: rgb(52, 52, 52);
+    position: relative;
+    z-index: 4;
+    display: inline-block;
+}
+
+#team h2::after {
+    content: "";
+    background-image: url(../img/dots.png);
+    background-repeat: repeat;
+    width: 100%;
+    height: 25px;
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: -1;
+}
+
+.team-content {
+    width: 100%;
+    background-color: #5B5B5B;
+}
+
+.team-content h5 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+}
+
+.team-content h6 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 17px;
+    line-height: 22px;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+}
+
+.team-img img {
+    transition: all 0.5s;
+}
+
+.team-img:hover img {
+    transform: scale(1.2);
+}
+
+.team-layer {
+    opacity: 0;
+    background-color: #fdfdfdf3;
+    position: absolute;
+    top: 0%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: all 0.5s;
+    inset: 5px;
+    transform: rotateY(180deg);
+    transition: all 0.5s;
+}
+
+.team-inner:hover .team-layer {
+    opacity: 1;
+    transform: rotateY(0deg);
+}
+
+.team-list ul li {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: black;
+}
+
+.team-list ul li i {
+    font-size: 20px;
+    line-height: 20px;
+    color: white;
+}
+
+.team-list ul li:hover {
+    background-color: #FDFDFD;
+    border: 1px solid rgba(0, 4, 0);
+}
+
+.team-list ul li:hover i {
+    color: black;
+}
+
+/* contact style */
+
+#contact h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    line-height: 44px;
+    font-weight: 900;
+    color: rgb(52, 52, 52);
+    position: relative;
+    z-index: 4;
+    display: inline-block;
+}
+
+#contact h2::after {
+    content: "";
+    background-image: url(../img/dots.png);
+    background-repeat: repeat;
+    width: 100%;
+    height: 25px;
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: -1;
+}
+
+.contact-inner .contact-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #EEEEEE;
+    transition: all 0.5s;
+}
+
+.contact-inner .contact-icon i {
+    font-size: 25px;
+    line-height: 25px;
+    color: #1C1C1C;
+    transition: all 0.5s;
+}
+
+.contact-inner h5 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    line-height: 18px;
+    font-weight: 700;
+    color: rgb(52, 52, 52);
+}
+
+.contact-inner p {
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    line-height: 24px;
+    font-weight: 400;
+    color: rgb(116, 129, 130);
+}
+
+#contact .container {
+    width: 65%;
+}
+
+.contact-inner:hover .contact-icon {
+    background-color: #1C1C1C;
+}
+
+.contact-inner:hover .contact-icon i {
+    color: #EEEEEE;
+}
+
+.form-control {
+    background-color: #F4F4F4;
+    border-color: transparent;
+}
+
+.form-control:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    border-color: transparent !important;
+    background-color: #F4F4F4;
+}
+
+.contact-form .btn {
+    padding: 10px 40px;
+    background-color: #1C1C1C;
+    color: white;
+    transition: all 0.5s;
+}
+
+.contact-form .btn:hover {
+    background-color: #FFFFFF;
+    color: #343434;
+    border: 1px solid #1C1C1C;
+}
+
+/* footer style */
+
+footer {
+    background-color: #1C1C1C;
+}
+
+footer p {
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    line-height: 21px;
+    font-weight: 400;
+    color: rgb(116, 129, 130);
+}
